@@ -1,7 +1,6 @@
 const { useState, useEffect, useRef } = React;
 const Icon = ({ name, size = 20, className, style }) => <i data-lucide={name} style={{ width: size, height: size, ...style }} className={className}></i>;
 
-// COMPONENT: Real-time System Clock
 const SystemClock = ({ theme }) => {
     const [time, setTime] = useState(new Date());
     useEffect(() => {
@@ -50,7 +49,6 @@ const RevealSection = ({ children, delay = 0 }) => {
 
 const Portfolio = () => {
     const [theme, setTheme] = useState('dark');
-    // SPELLING FIXED: IDENTITY_CONFIRMED
     const identityText = useTypewriter("IDENTITY_CONFIRMED", 100, 2500);
 
     useEffect(() => { 
@@ -150,10 +148,9 @@ const Portfolio = () => {
     return (
         <div className="min-h-screen relative">
             
-            {/* Header */}
             <header className="fixed top-0 left-0 w-full p-6 md:p-8 flex justify-between items-center z-50 pointer-events-none mix-blend-exclusion" style={{ mixBlendMode: theme === 'light' ? 'normal' : 'exclusion' }}>
                 <div className="flex items-center gap-4 pointer-events-auto">
-                     {/* SYSTEM CLOCK */}
+
                      <SystemClock theme={theme} />
                 </div>
                 <div className="flex items-center gap-6 pointer-events-auto">
@@ -164,10 +161,8 @@ const Portfolio = () => {
                 </div>
             </header>
 
-            {/* Main Content (gap 12) */}
             <main className="max-w-4xl mx-auto px-6 pt-32 pb-0 flex flex-col gap-12">
                 
-                {/* 1. HERO */}
                 <RevealSection>
                     <section className="text-center flex flex-col items-center">
                         <div className="data-label mb-8 tracking-[0.5em] font-bold typing-cursor min-h-[1.2em]" style={{ color: 'var(--text-header)' }}>{identityText}</div>
@@ -178,7 +173,6 @@ const Portfolio = () => {
                     </section>
                 </RevealSection>
 
-                {/* 2. ABOUT */}
                 <RevealSection delay={200}>
                     <section>
                         <div className="divider"><div className="divider-line"></div><div className="data-label">ABOUT</div><div className="divider-line"></div></div>
@@ -195,7 +189,6 @@ const Portfolio = () => {
                     </section>
                 </RevealSection>
 
-                {/* 3. SKILLS */}
                 <RevealSection delay={300}>
                     <section>
                         <div className="divider"><div className="divider-line"></div><div className="data-label">MY_SKILLS</div><div className="divider-line"></div></div>
@@ -214,7 +207,6 @@ const Portfolio = () => {
                     </section>
                 </RevealSection>
 
-                {/* 4. PROJECTS */}
                 <section>
                     <div className="divider"><div className="divider-line"></div><div className="data-label">PROJECT_ARCHIVE</div><div className="divider-line"></div></div>
                     <div className="flex flex-col gap-12">
@@ -248,7 +240,6 @@ const Portfolio = () => {
                     </div>
                 </section>
 
-                {/* 5. NOTES SECTION */}
                 <RevealSection delay={400}>
                     <section>
                         <div className="divider"><div className="divider-line"></div><div className="data-label">KNOWLEDGE_BASE</div><div className="divider-line"></div></div>
@@ -266,7 +257,6 @@ const Portfolio = () => {
                     </section>
                 </RevealSection>
 
-                {/* 6. CONTACT */}
                 <RevealSection delay={200}>
                     <section className="flex flex-col gap-10"> <div>
                             <div className="divider"><div className="divider-line"></div><div className="data-label">INITIATE_CONTACT</div><div className="divider-line"></div></div>
@@ -299,7 +289,6 @@ const Portfolio = () => {
                             </div>
                         </div>
 
-                        {/* FOOTER */}
                         <footer className="text-center pb-6">
                              <span className="data-label text-xs font-bold border-b pb-1" style={{ letterSpacing: '0.2em', color: 'var(--text-header)', borderColor: 'var(--text-header)' }}>© 2024 SAQUIB SHAKIL</span>
                         </footer>

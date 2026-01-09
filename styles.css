@@ -1,25 +1,21 @@
-/* --- THEME VARIABLES --- */
 :root {
-    /* DARK MODE (Cyber-Noir) */
+    
     --bg-color: #050505;
     --bg-gradient: radial-gradient(circle at 50% 30%, #1a1a1a 0%, #000000 70%);
     --text-main: #e0e0e0;
     --text-muted: #888;
     --text-header: #ffffff;
     
-    /* Glass Card */
     --glass-bg: rgba(20, 20, 20, 0.7);
     --glass-border: rgba(255, 255, 255, 0.08);
     --card-shadow: 0 20px 40px -10px rgba(0,0,0,0.5);
     --accent-edge: rgba(255, 255, 255, 0.5);
     
-    /* Effects */
     --shine-color: rgba(255, 255, 255, 0.1);
     --input-bg: rgba(255, 255, 255, 0.03);
     --input-border: rgba(255, 255, 255, 0.1);
     --cursor-color: #ffffff;
     
-    /* Name Animation Colors */
     --name-shine-1: rgba(255, 255, 255, 0.1);
     --name-shine-2: rgba(255, 255, 255, 0.9);
     
@@ -30,7 +26,7 @@
     --grain-opacity: 0.05;
 }
 
-/* LIGHT MODE */
+/* added toggle */
 [data-theme="light"] {
     --bg-color: #f8fafc; 
     --bg-gradient: radial-gradient(circle at 50% 0%, #ffffff 0%, #e2e8f0 100%);
@@ -54,7 +50,6 @@
     --grain-opacity: 0.03;
 }
 
-/* Base Settings */
 html { scroll-behavior: smooth; }
 ::selection { background: var(--selection-bg); }
 body {
@@ -67,7 +62,6 @@ body {
 }
 .font-header { font-family: 'Syncopate', sans-serif; }
 
-/* Background Layers */
 .noir-bg {
     position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -3;
     background: var(--bg-gradient); transition: background 0.8s ease;
@@ -87,7 +81,6 @@ body {
 }
 @keyframes drift { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-/* SCANLINE EFFECT */
 .scanlines {
     position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 9000;
     background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
@@ -95,7 +88,6 @@ body {
     opacity: 0.15;
 }
 
-/* Custom Cursor */
 #custom-cursor {
     position: fixed; top: 0; left: 0; width: 20px; height: 20px;
     border: 1px solid var(--cursor-color); border-radius: 50%;
@@ -112,7 +104,6 @@ body {
     background: var(--cursor-color); border-radius: 50%; transform: translate(-50%, -50%);
 }
 
-/* Glass Card */
 .cyber-glass {
     background: var(--glass-bg);
     backdrop-filter: blur(24px) saturate(120%);
@@ -128,7 +119,6 @@ body {
     border-color: var(--accent-edge);
 }
 
-/* GLITCH HOVER EFFECT */
 .cyber-glass:hover .glitch-target {
     animation: glitch 0.3s cubic-bezier(.25, .46, .45, .94) both infinite;
     color: var(--text-header);
@@ -149,7 +139,6 @@ body {
 }
 .cyber-glass:hover::before { left: 150%; }
 
-/* Text & Inputs */
 .data-label { text-transform: uppercase; letter-spacing: 0.25em; font-size: 0.7rem; color: var(--text-muted); font-weight: 700; }
 .divider-line { height: 1px; background: var(--text-muted); flex-grow: 1; opacity: 0.3; }
 
@@ -169,7 +158,6 @@ body {
 
 textarea.cyber-input { resize: vertical; min-height: 100px; max-height: 300px; }
 
-/* Name Shine */
 .name-shine {
     color: var(--text-header); position: relative; display: inline-block; overflow: hidden;
     transition: color 0.5s ease;
@@ -182,7 +170,6 @@ textarea.cyber-input { resize: vertical; min-height: 100px; max-height: 300px; }
 .name-shine:hover::after { animation: shine-pass 1.2s cubic-bezier(0.2, 0.0, 0.2, 1) infinite; }
 @keyframes shine-pass { 0% { left: -100%; } 100% { left: 200%; } }
 
-/* Animations */
 .reveal-on-scroll { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
 .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
 
