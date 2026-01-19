@@ -183,7 +183,7 @@ const Portfolio = () => {
                                 I am eager to leverage my technical skills and problem-solving abilities to contribute to a forward-thinking organization. Ready to embrace challenges, I aim to utilize my expertise for mutual growth and success.
                             </p>
                             <div className="flex gap-4">
-                                 <a href="https://drive.google.com/file/d/1auiaWAqEAy0q1ZtACCRXe7hpBmqPCV2O/view?usp=drivesdk" target="_blank" className="data-label border px-6 py-3 hover:bg-white hover:text-black transition-colors hover-target" style={{ borderColor: 'var(--text-muted)' }}>[ VIEW_RESUME ]</a>
+                                 <a href="https://drive.google.com/file/d/1YQC-qqs_HUPql2vd4-9QeI4n1yY6KYI7/view?usp=drive_link" target="_blank" className="data-label border px-6 py-3 hover:bg-white hover:text-black transition-colors hover-target" style={{ borderColor: 'var(--text-muted)' }}>[ VIEW_RESUME ]</a>
                             </div>
                         </div>
                     </section>
